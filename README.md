@@ -1,31 +1,26 @@
+<div align="center">
+
 # فاتورتي QR 🧾
 
-🔗 [جرّب النسخة أونلاين](https://claude.ai/artifact/WrvT7pcSZqL85EEQqJNuKu)
+**نظام فواتير ونقطة بيع (POS) عربي مع دعم QR / Barcode**
 
-نظام فواتير ونقطة بيع (POS) عربي مبني بـ **FastAPI + SQLite**، مع دعم أجهزة قراءة QR/Barcode. يعمل على جهازك بدون إنترنت.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ahmedsalahghareeb101/fawateer)
 
 ![لوحة التحكم](docs/dashboard.png)
 
-## لقطات من البرنامج
+</div>
 
-### نقطة البيع
-![نقطة البيع](docs/screen2.png)
+---
 
-### الفواتير
-![الفواتير](docs/screen3.png)
+يعمل **فاتورتي QR** على جهازك بدون إنترنت.
 
-### المنتجات
-![المنتجات](docs/screen4.png)
-
-### ملصقات QR
-![ملصقات QR](docs/screen5.png)
-
-### العملاء
-![العملاء](docs/screen6.png)
-
-## المميزات
+## ✨ المميزات
 
 - نقطة بيع مع خصم وضريبة (14% افتراضيًا) وطرق دفع متعددة
 - رموز QR للمنتجات والفواتير (JSON أو TLV Base64)
@@ -34,7 +29,7 @@
 - مخزون وعملاء وتقارير وتصدير CSV
 - نسخ احتياطي واستعادة لقاعدة البيانات
 
-## التشغيل على جهازك
+## 🚀 التشغيل على جهازك
 
 المتطلبات: Python 3.10 أو أحدث.
 
@@ -46,15 +41,16 @@ run.bat         # Windows
 
 ثم افتح `http://localhost:8090`. يبدأ البرنامج ببيانات تجريبية.
 
-## الاستضافة
+## ☁️ الاستضافة
 
 1. اضغط زر **Deploy to Render** بالأعلى وسجّل بحساب GitHub.
 2. اكتب قيمة قوية في `APP_PASSWORD`.
 3. بعد انتهاء النشر افتح اللينك وادخل باسم المستخدم `admin` والباسورد.
 
-> ⚠️ الخطة المجانية لا تحفظ الملفات: قاعدة البيانات تُمسح عند إعادة التشغيل. استخدمها للعرض فقط. للاستخدام الحقيقي استخدم قرصًا دائمًا واضبط `FAWATEERY_DB_PATH` عليه.
+> [!WARNING]
+> الخطة المجانية لا تحفظ الملفات: قاعدة البيانات تُمسح عند إعادة التشغيل. استخدمها للعرض فقط. للاستخدام الحقيقي استخدم قرصًا دائمًا واضبط `FAWATEERY_DB_PATH` عليه.
 
-## هيكل المشروع
+## 📁 هيكل المشروع
 
 ```
 app.py          API
