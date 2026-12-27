@@ -2,7 +2,7 @@
 
 نظام فواتير ونقطة بيع (POS) عربي مبني بـ **FastAPI + SQLite**، مع دعم أجهزة قراءة QR/Barcode. يعمل على جهازك بدون إنترنت.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ahmedsalahghareeb101/fawateery-qr)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ahmedsalahghareeb101/fawateer)
 
 ![لوحة التحكم](docs/dashboard.png)
 
