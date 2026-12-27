@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فاتورتي QR</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo" id="brand-logo"></div>
+        <div><div class="brand-title">فاتورتي QR</div><div class="brand-sub">فواتير ونقطة بيع</div></div>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-item" data-view="dashboard"><span data-icon="home" style="display:flex;width:19px;height:19px"></span><span>لوحة التحكم</span></button>
+        <button class="nav-item" data-view="pos"><span data-icon="cart" style="display:flex;width:19px;height:19px"></span><span>نقطة البيع</span><span class="nav-badge" id="nav-cart-badge" style="display:none"></span></button>
+        <button class="nav-item" data-view="invoices"><span data-icon="invoice" style="display:flex;width:19px;height:19px"></span><span>الفواتير</span></button>
+        <button class="nav-item" data-view="products"><span data-icon="box" style="display:flex;width:19px;height:19px"></span><span>المنتجات</span><span class="nav-badge warn" id="nav-lowstock-badge" style="display:none"></span></button>
+        <button class="nav-item" data-view="labels"><span data-icon="qr" style="display:flex;width:19px;height:19px"></span><span>ملصقات QR</span></button>
+        <button class="nav-item" data-view="customers"><span data-icon="users" style="display:flex;width:19px;height:19px"></span><span>العملاء</span></button>
+        <button class="nav-item" data-view="reports"><span data-icon="chart" style="display:flex;width:19px;height:19px"></span><span>التقارير</span></button>
+        <button class="nav-item" data-view="settings"><span data-icon="settings" style="display:flex;width:19px;height:19px"></span><span>الإعدادات</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sqlite-status-card">
+          <div class="sqlite-status-row"><span class="status-dot"></span>قاعدة البيانات</div>
+          <div class="sqlite-meta"><span id="sqlite-ver-label">SQLite</span><span id="sqlite-size-label"></span></div>
+        </div>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="القائمة" style="padding:8px"></button>
+        <div class="topbar-title-wrap">
+          <h1 class="topbar-title" id="page-title">لوحة التحكم</h1>
+          <div class="topbar-subtitle" id="page-subtitle"></div>
+        </div>
+        <form class="global-scan-bar" id="global-scan-form">
+          <span data-icon="qr" style="display:flex;width:18px;height:18px"></span>
+          <input id="global-scan-input" autocomplete="off" placeholder="امسح أو اكتب رمز QR">
+        </form>
+        <div class="topbar-actions">
+          <button class="btn btn-icon" id="sound-toggle-btn" type="button"></button>
+          <button class="btn btn-primary" id="quick-new-invoice-btn" type="button">فاتورة جديدة</button>
+        </div>
+      </header>
+      <main class="page-content" id="page-content"></main>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title"></h3>
+        <button class="btn btn-icon" id="modal-close-btn" type="button" style="padding:8px"></button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+  <div class="toast-container" id="toast-container"></div>
+  <script src="/static/js/icons.js"></script>
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/scanner.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
