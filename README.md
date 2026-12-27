@@ -1,10 +1,29 @@
 # فاتورتي QR 🧾
 
+🔗 [جرّب النسخة أونلاين](https://claude.ai/artifact/WrvT7pcSZqL85EEQqJNuKu)
+
 نظام فواتير ونقطة بيع (POS) عربي مبني بـ **FastAPI + SQLite**، مع دعم أجهزة قراءة QR/Barcode. يعمل على جهازك بدون إنترنت.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ahmedsalahghareeb101/fawateer)
 
 ![لوحة التحكم](docs/dashboard.png)
+
+## لقطات من البرنامج
+
+### نقطة البيع
+![نقطة البيع](docs/screen2.png)
+
+### الفواتير
+![الفواتير](docs/screen3.png)
+
+### المنتجات
+![المنتجات](docs/screen4.png)
+
+### ملصقات QR
+![ملصقات QR](docs/screen5.png)
+
+### العملاء
+![العملاء](docs/screen6.png)
 
 ## المميزات
 
